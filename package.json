@@ -1,6 +1,6 @@
 {
   "name": "@fringeworks/style-utils",
-  "version": "0.10.0",
+  "version": "1.0.0",
   "private": true,
   "description": "A library some will find handy, providing types and functions for building CSS libraries.",
   "keywords": [
