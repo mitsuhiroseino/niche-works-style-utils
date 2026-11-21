@@ -1,1 +1,1 @@
-export { default } from './resolveStyleState';
+export { default, default as resolveStyleState } from './resolveStyleState';

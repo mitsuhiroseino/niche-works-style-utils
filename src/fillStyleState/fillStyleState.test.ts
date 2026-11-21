@@ -66,4 +66,30 @@ describe('fillStyleState', () => {
       });
     });
   });
+
+  describe('null（取り消す値）', () => {
+    const fillNullable = fillStyleState<number | null, State>;
+
+    it('単純値の null は、全ステートを null にする', () => {
+      expect(fillNullable(null, states, 2)).toEqual({
+        base: null,
+        hover: null,
+        active: null,
+      });
+    });
+
+    it('ステートの null は、defaultValue で補わない', () => {
+      expect(fillNullable({ hover: null }, states, 2)).toEqual({
+        base: 2,
+        hover: null,
+        active: 2,
+      });
+    });
+
+    it('defaultValue の null も値として補う', () => {
+      expect(fillNullable(undefined, states, { base: null })).toEqual({
+        base: null,
+      });
+    });
+  });
 });

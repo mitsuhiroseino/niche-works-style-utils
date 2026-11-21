@@ -1,1 +1,1 @@
-export { default } from './fillStyleState';
+export { default, default as fillStyleState } from './fillStyleState';

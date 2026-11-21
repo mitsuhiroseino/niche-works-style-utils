@@ -49,9 +49,9 @@ export type StyleState<T, S extends string> = T | StyleStateRecord<T, S>;
 export type WithChildStyle<I, C extends object = {}> = C & I;
 
 /**
- * 結果のスタイル
+ * 要素に付けるクラスとスタイル
  */
-export type StyleResult = {
+export type ElementStyle = {
   /**
    * クラス
    */
